@@ -1,6 +1,6 @@
 
 
-
+my GPU chip <http://vulkan.gpuinfo.org/displayreport.php?id=1027>
 
 ### Mesa >= 17.0
 <https://pkg-xorg.alioth.debian.org/howto/build-mesa.html>
